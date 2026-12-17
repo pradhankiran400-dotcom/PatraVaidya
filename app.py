@@ -54,6 +54,9 @@ def predict_leaf(image: Image.Image):
         logits = model(tensor)
         probs = F.softmax(logits, dim=1).squeeze(0).cpu().tolist()
 
+    if max(probs) < 0.75:
+        return {"Not a valid leaf image (Low confidence)": 1.0}
+
     return {
         format_class_name(cls_name): float(prob)
         for cls_name, prob in zip(CLASS_NAMES, probs)
