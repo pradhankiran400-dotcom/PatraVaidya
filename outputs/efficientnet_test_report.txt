@@ -1,0 +1,25 @@
+Model: efficientnet
+Test Accuracy: 0.9855
+Test Macro F1: 0.9828
+
+                                             precision    recall  f1-score   support
+
+              Pepper__bell___Bacterial_spot     0.9868    1.0000    0.9933       149
+                     Pepper__bell___healthy     0.9955    1.0000    0.9977       221
+                      Potato___Early_blight     1.0000    0.9933    0.9967       150
+                       Potato___Late_blight     0.9868    0.9933    0.9900       150
+                           Potato___healthy     0.9583    1.0000    0.9787        23
+                      Tomato_Bacterial_spot     0.9937    0.9906    0.9922       319
+                        Tomato_Early_blight     0.9928    0.9200    0.9550       150
+                         Tomato_Late_blight     0.9792    0.9861    0.9826       287
+                           Tomato_Leaf_Mold     0.9592    0.9860    0.9724       143
+                  Tomato_Septoria_leaf_spot     0.9738    0.9774    0.9756       266
+Tomato_Spider_mites_Two_spotted_spider_mite     0.9959    0.9722    0.9839       252
+                        Tomato__Target_Spot     0.9535    0.9762    0.9647       210
+      Tomato__Tomato_YellowLeaf__Curl_Virus     0.9979    1.0000    0.9990       482
+                Tomato__Tomato_mosaic_virus     1.0000    0.9464    0.9725        56
+                             Tomato_healthy     0.9793    0.9958    0.9875       238
+
+                                   accuracy                         0.9855      3096
+                                  macro avg     0.9835    0.9825    0.9828      3096
+                               weighted avg     0.9856    0.9855    0.9854      3096
